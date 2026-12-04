@@ -1,0 +1,6 @@
+{
+  "name": "MartPulse",
+  "description": "Retail store POS checkout, barcode scanner, inventory restock, customer credit ledger, and daily cash flow workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
